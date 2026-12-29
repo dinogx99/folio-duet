@@ -1,12 +1,27 @@
-# Folio Duet
+# <img src="assets/readme/icon.svg" width="36" alt="Folio Duet icon"> Folio Duet
 
-A static English and Arabic portfolio with right-to-left layouts and a filterable project gallery.
+Build a static portfolio in English and Arabic. Readers can switch direction without losing the selected project filter.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/hero.svg">
+  <img src="assets/readme/hero.gif" width="100%" alt="English project cards switch to Arabic and right-to-left alignment.">
+</picture>
+
+## Try the language switch
+
+1. Open [index.html](index.html) from a downloaded copy in a browser. No install or server is needed.
+2. Select **Web** to isolate the print gallery.
+3. Press **AR**. The layout moves right to left and the same project remains selected. Press **EN** to switch back.
 
 ![Folio Duet showing a sample print collection and project filters](preview.png)
 
-## Preview
+## Choose what to edit
 
-Open **index.html** directly in a modern browser. No build step, account, web fonts or backend is required. Select **Web** to show the sample gallery project, then switch to **AR**. The filter stays active as the page switches direction.
+| File | Responsibility |
+| --- | --- |
+| [index.html](index.html) | Brand and page metadata |
+| [gallery.js](gallery.js) | Translation pairs, categories and projects |
+| [style.css](style.css) | Colors, progress width and responsive layout |
 
 ## Make it yours
 
@@ -27,3 +42,5 @@ Open **index.html** directly in a modern browser. No build step, account, web fo
 ## Publish
 
 Copy **index.html**, **gallery.js** and **style.css** to the same directory on a static host. The sample projects and studio counts are fictional. Everything in these files is public. This edition has no dashboard, tracking, uploads, contact form or data collection.
+
+[Static banner](assets/readme/hero.svg)
