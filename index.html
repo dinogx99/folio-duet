@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An editable portfolio in English and Arabic.">
+  <title>Folio Duet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#hero">Folio Duet</a>
+      <div class="header-actions">
+        <button class="ghost-button" id="lang-toggle" type="button">AR</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow" id="hero-subtitle"></p>
+          <h1 id="hero-title"></h1>
+          <p class="hero-body" id="hero-body"></p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#projects" id="hero-primary"></a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="signal-panel">
+            <div class="signal-panel__top"><span id="signal-status"></span><span id="signal-label"></span></div>
+            <div class="signal-grid">
+              <div class="mini-card mini-card--manual">
+                <span id="manual-label"></span>
+                <strong id="manual-counter"></strong>
+                <p id="manual-caption"></p>
+              </div>
+              <div class="mini-card mini-card--auto">
+                <span id="auto-label"></span>
+                <strong id="auto-counter"></strong>
+                <p id="auto-caption"></p>
+              </div>
+              <div class="mini-card mini-card--wide">
+                <span id="queue-label"></span>
+                <div class="queue-track"><div class="queue-bar" id="queue-bar"></div></div>
+                <p id="queue-caption"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow" id="projects-subtitle"></p>
+          <h2 id="projects-title"></h2>
+          <p id="projects-body"></p>
+        </div>
+        <div class="filter-row" id="project-filters"></div>
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+
+    </main>
+  </div>
+  <script src="gallery.js"></script>
+</body>
+</html>
